@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"content="Página informativa del arte griego" />
+    <meta name="robots"content="index, follow" />
+    <link rel="shortcut icon" href="IMG/iconol4.png" type="image/x-icon" />
+    <link rel="stylesheet" href="back.css" type="text/css"/>
+    <script type="text/JavaScript" src="alert.js"></script>
+
+    <title>FORMULARIO DE SATISFACCIÓN</title>
+</head>
+<body>
+    <div id="franja">
+    <header id="inicio">
+        <img src="IMG/descarga.JPG" align="center"> 
+        Escultura Griega
+        
+    </header>
+    <nav>
+    <h1>FORMULARIO DE SATISFACCION</h1>
+    <li><p><a href="index.html">Pagina principal</a></p></li>
+    <section id="contenido"> 
+     <form method="post"><br>
+        <fieldset>
+         <legend>Datos personales</legend>
+         Nombre(opcional): <input type="text" size="30" title="Escribe tu nombre real. Es el que aparecerá en tu..." name="nombre" /><br>
+         Correo: <input type="email" placeholder="usuario@dominio.com" size="40" title="Escribe tu correo electrónico..." name="mail" required/><br>
+        </fieldset>
+        <fieldset>
+         <legend>Valoración de la pagina</legend>
+         Valoración general(1-10): <input type="number" min="1" max="10" step="1" value="1" title="Valoracion" name="val"/><br>
+         ¿Recomendaria la página a tus conocidos?
+         <input type="radio" name="proceso" value="si" checked/> Si
+         <input type="radio" name="proceso" value="No" checked/> No<br>
+         Esta página le a parecido...<br>
+         <input type="checkbox" name="destino1" value="Inf" /> Informativa
+         <input type="checkbox" name="destino2" value="At-Vs" /> Atractiva visualmente
+         <input type="checkbox" name="destino3" value="Fa-Ma" /> Facil de manejar 
+        </fieldset>
+        <fieldset>
+          Sugerencias:<br> <textarea name="descripcion"></textarea><p></p><br>
+          Dia de la valoración...<br>
+          <input type="date" value="2025-10-29" name="dia" title="Dia actual..."/>
+        </fieldset> 
+        <input id="boton_enviar" type="submit" value="Enviar">
+     </form>
+    </section> 
+    <a href="#Inicio">sube al inicio</a><br>
+    </nav>
+    </div>
+</body>
+</html>

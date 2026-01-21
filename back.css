@@ -1,0 +1,42 @@
+body{
+    background:url("IMG/fondol3.jpg");  
+    background-repeat:no-repeat;
+    background-color:#F9F1CF;
+ }
+header{
+    width:1000px;
+    margin:0 auto;
+    position:relative;
+    font-family:alegreya-light;
+    font-size:24px;
+    color:white;
+  }
+#franja{
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    height:125px;
+    background-color:#313B44;
+    border-bottom:6px black solid;
+  }
+nav{
+    width:800px;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:50px;
+    font-size:20px;
+  }
+#contenido{
+    width: 980px;
+    margin:0 auto;
+    margin-top: 50px;
+  }
+a{
+    text-decoration:none;
+    color: orange;
+    font-size:20px;
+   }
+a:hover{
+    color:white;
+   }
